@@ -74,7 +74,7 @@ LIGGGHTS version and enabled packages.
 Typical execution:
 
 ```bash
-mpirun -np <NPROCS> lmp_auto < in.jamming+40000+friction0.1
+mpirun -np <NPROCS> lmp_auto -in in.jamming+40000+friction0.1
 ```
 
 Replace `lmp_auto` and `<NPROCS>` with the executable name and MPI process
