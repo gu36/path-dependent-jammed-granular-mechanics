@@ -4,6 +4,9 @@ title: "Path-Dependent Mechanical Responses under Compression and Expansion in F
 type: software
 authors:
   - name: "J. K. Gu"
+version: "1.0.0"
+date-released: "2026-06-12"
+doi: "10.5281/zenodo.20661070"
 repository-code: "https://github.com/gu36/path-dependent-jammed-granular-mechanics"
 license: MIT
 keywords:

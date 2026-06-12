@@ -1,5 +1,7 @@
 # Path-Dependent Mechanical Responses in Jammed Granular Systems
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20661070.svg)](https://doi.org/10.5281/zenodo.20661070)
+
 This repository contains the LIGGGHTS input scripts and representative
 simulation data used to study path-dependent mechanical responses under
 compression and expansion in frictionless and frictional jammed granular
@@ -87,12 +89,18 @@ repository.
 
 ## Citation
 
-Citation metadata are provided in [`CITATION.cff`](CITATION.cff). The formal
-paper citation and archival DOI will be added after manuscript publication and
-Zenodo release.
+The archived `v1.0.0` release is available at:
+
+> Gu, J. K. (2026). *Path-Dependent Mechanical Responses under Compression
+> and Expansion in Frictionless and Frictional Jammed Granular Systems*
+> (Version 1.0.0) [Computer software]. Zenodo.
+> https://doi.org/10.5281/zenodo.20661070
+
+The version DOI above identifies the exact archived release. The concept DOI
+`10.5281/zenodo.20661069` always resolves to the latest archived version.
+Additional citation metadata are provided in [`CITATION.cff`](CITATION.cff).
 
 ## License
 
 The scripts and example data are released under the MIT License. See
 [`LICENSE`](LICENSE).
-
