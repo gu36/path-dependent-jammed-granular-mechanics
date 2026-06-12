@@ -1,0 +1,24 @@
+# LIGGGHTS runtime output
+log.*
+screen.*
+*.restart
+restart*
+*.dump
+*.cfg
+*.vtk
+*.vtu
+*.pvtu
+
+# Large generated directories
+dump_contacts*/
+dump_particles*/
+restart*/
+
+# Local analysis and editor files
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
+

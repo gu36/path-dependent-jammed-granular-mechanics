@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these scripts or data, please cite this repository and the associated paper."
+title: "Path-Dependent Mechanical Responses under Compression and Expansion in Frictionless and Frictional Jammed Granular Systems"
+type: software
+authors:
+  - name: "J. K. Gu"
+repository-code: "https://github.com/gu36/path-dependent-jammed-granular-mechanics"
+license: MIT
+keywords:
+  - granular matter
+  - jamming
+  - discrete element method
+  - LIGGGHTS
+  - athermal quasistatic compression
+  - athermal quasistatic expansion
+  - path dependence
