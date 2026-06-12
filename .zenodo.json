@@ -1,0 +1,20 @@
+{
+  "title": "Path-Dependent Mechanical Responses under Compression and Expansion in Frictionless and Frictional Jammed Granular Systems",
+  "description": "LIGGGHTS input scripts and representative simulation data for studying path-dependent pressure, coordination, rattler fractions, and elastic moduli under athermal quasistatic compression and expansion in frictionless and frictional jammed granular systems.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Gu, J. K."
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "granular matter",
+    "jamming",
+    "discrete element method",
+    "LIGGGHTS",
+    "athermal quasistatic compression",
+    "athermal quasistatic expansion",
+    "path dependence"
+  ]
+}
