@@ -1,6 +1,6 @@
 {
-  "title": "Path-Dependent Mechanical Responses under Compression and Expansion in Frictionless and Frictional Jammed Granular Systems",
-  "description": "LIGGGHTS input scripts and representative simulation data for studying path-dependent pressure, coordination, rattler fractions, and elastic moduli under athermal quasistatic compression and expansion in frictionless and frictional jammed granular systems.",
+  "title": "Path-dependent force-network memory in frictionless and frictional jammed sphere packings under quasistatic compression and decompression",
+  "description": "LIGGGHTS input scripts and representative simulation data for studying path-dependent force-network memory, pressure, coordination, rattler fractions, and elastic moduli under athermal quasistatic compression and decompression in frictionless and frictional jammed sphere packings.",
   "upload_type": "software",
   "creators": [
     {

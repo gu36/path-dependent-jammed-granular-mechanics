@@ -1,18 +1,18 @@
-# Path-Dependent Mechanical Responses in Jammed Granular Systems
+# Path-dependent force-network memory in frictionless and frictional jammed sphere packings under quasistatic compression and decompression
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20661070.svg)](https://doi.org/10.5281/zenodo.20661070)
 
 This repository contains the LIGGGHTS input scripts and representative
-simulation data used to study path-dependent mechanical responses under
-compression and expansion in frictionless and frictional jammed granular
-systems.
+simulation data used to study path-dependent force-network memory under
+quasistatic compression and decompression in frictionless and frictional
+jammed sphere packings.
 
-中文题目：无摩擦与有摩擦堵塞颗粒体系中压缩/膨胀路径依赖的力学响应
+中文题目：准静态压缩与卸载下无摩擦和有摩擦堵塞球形颗粒堆积中的路径依赖力网络记忆
 
 Proposed manuscript title:
 
-> Path-Dependent Mechanical Responses under Compression and Expansion in
-> Frictionless and Frictional Jammed Granular Systems
+> Path-dependent force-network memory in frictionless and frictional jammed
+> sphere packings under quasistatic compression and decompression
 
 ## Scientific scope
 
@@ -91,8 +91,9 @@ repository.
 
 The archived `v1.0.0` release is available at:
 
-> Gu, J. K. (2026). *Path-Dependent Mechanical Responses under Compression
-> and Expansion in Frictionless and Frictional Jammed Granular Systems*
+> Gu, J. K. (2026). *Path-dependent force-network memory in frictionless and
+> frictional jammed sphere packings under quasistatic compression and
+> decompression*
 > (Version 1.0.0) [Computer software]. Zenodo.
 > https://doi.org/10.5281/zenodo.20661070
 
